@@ -1,5 +1,5 @@
 # Yassine Amraoui
-[Linkedin](https://www.linkedin.com/in/amraoui-yassine/) | [Syntra Labs](https://github.com/Syntra-Labs) -->| [Syntra-Tutor](https://github.com/Syntra-Tutor)
+[Linkedin](https://www.linkedin.com/in/amraoui-yassine/) | [Syntra Labs](https://github.com/Syntra-Labs) | [Syntra-Tutor](https://github.com/Syntra-Tutor)
 ## Projects
 
 ### C/C++/ASM
